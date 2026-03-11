@@ -1,0 +1,22 @@
+# Dependencies (jika pakai npm/node)
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Optional: uncomment jika tidak ingin ikut di repo
+# logo/
+# "Foto QR/"

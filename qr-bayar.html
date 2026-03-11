@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bayar dengan QRIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-qr">
+  <div id="page-loader" class="page-loader">
+    <div class="page-loader-spinner"></div>
+    <p class="page-loader-text">Memuat...</p>
+  </div>
+  <header class="site-header">
+    <a href="index.html" class="site-brand">
+      <span class="site-logo"><img src="logo/lg.ico" alt="Jual Lisensi Perangkat Lunak"></span>
+      <span class="site-brand-title">Payment License Activator</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Pilih Paket</a>
+    </nav>
+  </header>
+  <h1>Bayar dengan QRIS</h1>
+  <p class="paket" id="paket-label">Paket Lisensi</p>
+  <div class="qris-box">
+    <img src="Foto QR/qr.jpeg" alt="QRIS" id="qr-img" onerror="this.src='qr.jpeg';">
+  </div>
+  <p class="nominal" id="nominal">Rp 0</p>
+  <p class="hint">Scan QR dengan Dana / OVO / GoPay, masukkan nominal di atas.<br>Setelah bayar, klik tombol di bawah untuk konfirmasi ke WhatsApp.</p>
+  <div class="btn-wrap">
+    <a href="#" id="btn-konfirmasi" class="btn btn-confirm">Konfirmasi Saya Sudah Bayar</a>
+    <a href="index.html" class="btn" id="link-kembali">Kembali ke Pilih Paket</a>
+  </div>
+
+  <footer class="site-footer">
+    <a href="https://www.instagram.com/rgiar_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <p class="site-footer-copy">© Copyright Astu est Licence pro 2022</p>
+  </footer>
+
+  <script>
+    (function() {
+      var wa = '6281338342005';
+      var params = new URLSearchParams(window.location.search);
+      var paket = params.get('paket') || '';
+      var data = {
+        '2bulan': { label: 'Paket 2 Bulan', nominal: 'Rp 62.000' },
+        '6bulan': { label: 'Paket 6 Bulan', nominal: 'Rp 182.000' },
+        '1tahun': { label: 'Paket 1 Tahun', nominal: 'Rp 372.000' }
+      };
+      var d = data[paket] || { label: 'Paket Lisensi', nominal: 'Rp 62.000 / 182.000 / 372.000' };
+      document.getElementById('paket-label').textContent = d.label;
+      document.getElementById('nominal').textContent = d.nominal;
+
+      var msgKonfirmasi = 'Halo, konfirmasi pembayaran nominal *' + d.nominal + '* untuk ' + d.label + '. Mohon dicek. Terima kasih.';
+      var btn = document.getElementById('btn-konfirmasi');
+      btn.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msgKonfirmasi);
+      btn.target = '_blank';
+      btn.rel = 'noopener';
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.open(btn.href, '_blank', 'noopener');
+      });
+
+      function hideLoader() {
+        var el = document.getElementById('page-loader');
+        if (el) el.classList.add('hide');
+      }
+      setTimeout(hideLoader, 3000);
+
+      document.getElementById('link-kembali').addEventListener('click', function(e) {
+        e.preventDefault();
+        var loader = document.getElementById('page-loader');
+        loader.classList.remove('hide');
+        loader.querySelector('.page-loader-text').textContent = 'Membuka...';
+        window.location.href = 'index.html';
+      });
+    })();
+  </script>
+</body>
+</html>

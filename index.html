@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jual Lisensi Perangkat Lunak — Kode Aplikasi Python</title>
+  <meta name="description" content="Jual Lisensi Perangkat Lunak — lisensi kode aplikasi Python. Paket 2 bulan, 6 bulan, 1 tahun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="page-loader" class="page-loader">
+    <div class="page-loader-spinner"></div>
+    <p class="page-loader-text">Memuat...</p>
+  </div>
+  <header class="site-header">
+    <a href="index.html" class="site-brand">
+      <span class="site-logo"><img src="logo/lg.ico" alt="Jual Lisensi Perangkat Lunak"></span>
+      <span class="site-brand-title">Payment License Activator</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Pilih Paket</a>
+    </nav>
+  </header>
+  <div class="pricing-container">
+    <div class="header">
+      <div class="header-hero-wrap">
+        <h1 class="header-hero">
+          <span class="header-hero-main">Jual Lisensi Perangkat Lunak</span>
+          <span class="header-tagline">Lisensi Kode Aplikasi Python</span>
+        </h1>
+      </div>
+      <h2 class="header-heading">Pilih Paket Lisensi</h2>
+      <p class="header-desc">Aktifkan lisensi untuk kode aplikasi Python. Pilih paket dan hubungi kami via WhatsApp untuk pemesanan.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="badge">Paket Singkat</div>
+        <h2>2 Bulan</h2>
+        <div class="duration">Cocok untuk uji coba lebih lama</div>
+        <div class="price">Rp 62.000 <span>sekali bayar</span></div>
+        <div class="per-month">≈ Rp 31.000 / bulan</div>
+        <ul class="features">
+          <li>Akses penuh semua fitur</li>
+          <li>Pembaruan otomatis selama masa aktif</li>
+          <li>Dukungan via email</li>
+        </ul>
+        <a href="#" id="link-2bulan" class="btn-outline btn" style="display:block;text-align:center;text-decoration:none;">Order 2 Bulan</a>
+      </div>
+
+      <div class="card">
+        <div class="badge badge-popular">Paling Populer</div>
+        <h2>6 Bulan</h2>
+        <div class="duration">Pilihan hemat untuk penggunaan rutin</div>
+        <div class="price">Rp 182.000 <span>sekali bayar</span></div>
+        <div class="per-month">≈ Rp 30.300 / bulan</div>
+        <ul class="features">
+          <li>Semua fitur paket 2 bulan</li>
+          <li>Prioritas dukungan teknis</li>
+          <li>Rekomendasi pengaturan optimal</li>
+        </ul>
+        <a href="#" id="link-6bulan" class="btn" style="display:block;text-align:center;text-decoration:none;">Order 6 Bulan</a>
+      </div>
+
+      <div class="card">
+        <div class="badge">Paket Tahunan</div>
+        <h2>1 Tahun</h2>
+        <div class="duration">Untuk pengguna setia dan bisnis</div>
+        <div class="price">Rp 372.000 <span>sekali bayar</span></div>
+        <div class="per-month">≈ Rp 31.000 / bulan</div>
+        <ul class="features">
+          <li>Akses prioritas ke fitur baru</li>
+          <li>Dukungan teknis premium</li>
+          <li>Opsi perpanjangan otomatis</li>
+        </ul>
+        <a href="#" id="link-1tahun" class="btn-outline btn" style="display:block;text-align:center;text-decoration:none;">Order 1 Tahun</a>
+      </div>
+    </div>
+
+    <p class="note">
+      Hubungi kami via WhatsApp untuk konfirmasi pemesanan dan pembayaran.
+    </p>
+
+  </div>
+
+  <footer class="site-footer">
+    <a href="https://www.instagram.com/rgiar_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <p class="site-footer-copy">© Copyright Astu est Licence pro 2022</p>
+  </footer>
+
+  <script>
+    (function() {
+      var wa = '6281338342005';
+      var msg = {
+        '2bulan': 'Halo, saya ingin order *Paket Lisensi 2 Bulan*. Nominal *Rp 62.000*.',
+        '6bulan': 'Halo, saya ingin order *Paket Lisensi 6 Bulan*. Nominal *Rp 182.000*.',
+        '1tahun': 'Halo, saya ingin order *Paket Lisensi 1 Tahun*. Nominal *Rp 372.000*.'
+      };
+      function openWa(text) {
+        window.open('https://wa.me/' + wa + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      }
+      function openQrPage(paket) {
+        window.open('qr-bayar.html?paket=' + paket, '_blank', 'noopener');
+      }
+      function hideLoader() {
+        var el = document.getElementById('page-loader');
+        if (el) el.classList.add('hide');
+      }
+      setTimeout(hideLoader, 3000);
+      document.getElementById('link-2bulan').addEventListener('click', function(e) {
+        e.preventDefault();
+        openQrPage('2bulan');
+        openWa(msg['2bulan']);
+      });
+      document.getElementById('link-6bulan').addEventListener('click', function(e) {
+        e.preventDefault();
+        openQrPage('6bulan');
+        openWa(msg['6bulan']);
+      });
+      document.getElementById('link-1tahun').addEventListener('click', function(e) {
+        e.preventDefault();
+        openQrPage('1tahun');
+        openWa(msg['1tahun']);
+      });
+    })();
+  </script>
+</body>
+</html>
+
